@@ -1,0 +1,1 @@
+'use client'; import {useStore} from '@/lib/store'; export default function TombolFavorit({id}:{id:number}){ const {fav,toggleFav}=useStore(); const on=fav.includes(id); return <button onClick={()=>toggleFav(id)} style={{background:on?'#F43F5E':'#1E293B',padding:'10px 16px',borderRadius:12}}>{on?'❤️ Favorit':'🤍 Tambah Favorit'}</button>}
